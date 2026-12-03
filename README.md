@@ -90,7 +90,7 @@ streamlit run app.py
 This project demonstrates how supervised machine learning can help telecommunications companies identify customers who may be at risk of leaving and support customer retention strategies.
 
 
-🚀 Live Demo
+live Demo
 
 Try the Customer Churn Prediction application here:
 
